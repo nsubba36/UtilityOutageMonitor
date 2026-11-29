@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="UtilityOutageMonitor.AspireMonitor/UtilityOutageMonitor.AspireMonitor.csproj" />
+  <Project Path="UtilityOutageMonitor.ServiceDefaults/UtilityOutageMonitor.ServiceDefaults.csproj" />
+  <Project Path="UtilityOutageMonitor.WebMvc/UtilityOutageMonitor.WebMvc.csproj" />
+</Solution>
